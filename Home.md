@@ -1,1 +1,1 @@
-La interfaz esta realizada con PyQt de modo que el frontend y backend estan realizados en Python.
+Esta es la wiki para la app de transferencias, se pueden encontrar las tecnologias utilizadas.
