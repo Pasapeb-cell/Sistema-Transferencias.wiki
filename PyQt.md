@@ -1,0 +1,1 @@
+Agregar informacion de la version de PyQt utilizada
